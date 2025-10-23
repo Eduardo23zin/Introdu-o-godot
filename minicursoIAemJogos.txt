@@ -1,0 +1,7 @@
+Caminho Pathmind: NPCs encontram o caminho entre dois pontos
+
+
+Cérebro de alto nível: comportamento(Sabe tudo do jogo)
+Cérebro tático: sentido (Reações imediatas)
+
+Arvores de decisão; oferecem uma maneira estruturada
